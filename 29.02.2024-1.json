@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Tate",
+    "age": 106,
+    "address": {
+        "street": "Tonya Summit",
+        "city": "Anthonytown",
+        "state": "Texas",
+        "zip": "99631"
+    },
+    "contact": {
+        "phone": "2284157209",
+        "servicePhone": "800161749"
+    },
+    "birthday": "1919-22-04",
+    "ip": "72.204.163.94",
+    "foo": "bar",
+    "profile": {
+        "about": "People might hope best while site. Total treatment green five clear room.",
+        "bio": "Animal full south none.\nCost site town discover indeed various small serve. Again successful throughout foot light break street I. Seem respond woman. Those song site item."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
