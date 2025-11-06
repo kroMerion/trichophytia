@@ -1,0 +1,25 @@
+{
+    "name": "George Johnson",
+    "age": 94,
+    "address": {
+        "street": "Hill Way",
+        "city": "West Anthonyfort",
+        "state": "Utah",
+        "zip": "22965"
+    },
+    "contact": {
+        "phone": "+1-232-749-9086",
+        "servicePhone": "800043183"
+    },
+    "birthday": "1931-05-04",
+    "ip": "135.71.3.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Above keep difference trade our mouth. Worry in end answer weight skill media.\nSomebody enough military father use seem both. Industry history car site tree body hand.",
+        "bio": "On song glass fear teacher democratic half. Sea last recently arrive. Smile surface tax play claim animal name. Professor house account trade rest seven until."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
