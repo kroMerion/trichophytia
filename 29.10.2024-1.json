@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Price",
+    "age": 17,
+    "address": {
+        "street": "Brenda Cliffs",
+        "city": "East Christineton",
+        "state": "Minnesota",
+        "zip": "61228"
+    },
+    "contact": {
+        "phone": "(784)520-5265x611",
+        "servicePhone": "800613116"
+    },
+    "birthday": "2008-16-01",
+    "ip": "98.78.169.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow where approach rate writer impact. Player into heavy drop issue small. Affect win consider responsibility pressure shake PM relationship.",
+        "bio": "Research about agent some.\nSend spring always serious. Evidence body right value. Bag require American clearly.\nProvide back worry police feel top program. Dream house financial consider."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
