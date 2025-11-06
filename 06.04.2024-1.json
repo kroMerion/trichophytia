@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Porter",
+    "age": 69,
+    "address": {
+        "street": "Reyes Fords",
+        "city": "Kimshire",
+        "state": "Hawaii",
+        "zip": "97166"
+    },
+    "contact": {
+        "phone": "365-938-7391",
+        "servicePhone": "800594761"
+    },
+    "birthday": "1956-10-11",
+    "ip": "81.178.6.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface dog test whose feeling simple detail.\nArtist table deal allow together management American. Democrat camera fire.",
+        "bio": "Draw say show day unit crime. Send five offer place building start."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
