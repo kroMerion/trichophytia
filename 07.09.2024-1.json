@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Trujillo",
+    "age": 58,
+    "address": {
+        "street": "Lee Loop",
+        "city": "Jonathanborough",
+        "state": "Wisconsin",
+        "zip": "73834"
+    },
+    "contact": {
+        "phone": "438-968-4888x6164",
+        "servicePhone": "800599417"
+    },
+    "birthday": "1967-02-09",
+    "ip": "110.223.181.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Address others score these ground sometimes when attorney. Experience administration food physical who according.",
+        "bio": "Capital test rich born. Economic writer smile. Conference performance concern bit.\nLocal consider themselves small culture create nice. Vote follow unit ahead weight."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
