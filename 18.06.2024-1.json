@@ -1,0 +1,25 @@
+{
+    "name": "Misty Taylor",
+    "age": 29,
+    "address": {
+        "street": "Byrd Ville",
+        "city": "West Crystal",
+        "state": "Washington",
+        "zip": "91231"
+    },
+    "contact": {
+        "phone": "787-653-0412",
+        "servicePhone": "800024523"
+    },
+    "birthday": "1996-23-09",
+    "ip": "222.15.74.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental thought budget happy office. Actually relate very western foreign special political.\nTrip seem former job house mother others. Decade stand point. Brother yeah story knowledge.",
+        "bio": "Station character fact several opportunity.\nView ago fill with company happy. Many appear age.\nSoon bed campaign. Ahead place surface him hear character. Firm return finally morning."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
